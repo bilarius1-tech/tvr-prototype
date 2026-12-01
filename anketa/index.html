@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>Анкета по проекту ТВР</title><link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="../assets/app.css?v=1">
+<style>
+body{padding-bottom:96px}
+.q{background:#fff;border-radius:14px;padding:16px;margin:10px 0;box-shadow:var(--sh)}
+.q h3{font-size:16px;margin-bottom:4px}.q .d{font-size:13px;color:var(--muted);margin-bottom:10px}
+.q label.o{display:flex;gap:10px;align-items:flex-start;min-height:40px;padding:8px 0;font-size:15px;cursor:pointer;border-bottom:1px solid var(--line)}
+.q label.o:last-of-type{border-bottom:0}
+.q input[type=checkbox],.q input[type=radio]{width:20px;height:20px;margin:1px 0 0;accent-color:var(--primary);flex:none}
+.known{display:inline-flex;gap:4px;align-items:center;font-size:11.5px;font-weight:600;background:var(--ok-soft);color:var(--green-d);border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:2px}
+.sec-t{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:22px 4px 6px}
+.wrapA{max-width:720px;margin:0 auto;padding:0 12px}
+.topA{background:#fff;padding:16px 12px;border-bottom:1px solid var(--line)}
+.inp+.inp{margin-top:8px}
+</style></head><body>
+<div class="topA"><div class="wrapA"><a class="logo" href="../"><span class="logo-mark">ТВР</span><span>Анкета по проекту</span></a></div></div>
+<main class="wrapA">
+<div class="note ok" style="margin-top:14px"><svg class="lucide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><div><b>Ответы никуда не отправляются.</b> Черновик хранится только в этом браузере. В конце нажмите «Скачать ответы (.txt)» или «Скопировать» и пришлите нам файл в мессенджер. Фото и логотип — тоже в мессенджер.</div></div>
+<p class="small muted">Мы уже знаем часть ответов из разговора — они отмечены <span class="known">известно</span> и заполнены. Поправьте, если что-то не так. Посмотреть прототип: <a href="../" style="color:var(--primary-d)">открыть</a>.</p>
+<form id="f">
+<div class="sec-t">Контакты</div>
+<div class="q"><h3>Ваши контакты</h3><div class="d">Для договора и связи. Не публикуются.</div>
+<input class="inp" name="Имя и фамилия" placeholder="Имя и фамилия"><input class="inp" name="Компания / ИП / самозанятый" placeholder="Компания, ИП или самозанятый"><input class="inp" name="Телефон" placeholder="Телефон" inputmode="tel"><input class="inp" name="Почта" placeholder="Почта" inputmode="email"><input class="inp" name="Telegram" placeholder="Telegram"></div>
+
+<div class="sec-t">Бренд и домен</div>
+<div class="q"><h3>Название сервиса</h3><label class="o"><input type="radio" name="Название" value="ТВР — Технологии Внутреннего Ремонта" checked>ТВР — Технологии Внутреннего Ремонта <span class="known">из вашего макета</span></label><label class="o"><input type="radio" name="Название" value="Другое">Другое</label><input class="inp" name="Название — другое" placeholder="Своё название"></div>
+<div class="q"><h3>Логотип и цвета</h3><label class="o"><input type="radio" name="Логотип" value="Есть логотип, пришлю">Есть логотип, пришлю в мессенджер</label><label class="o"><input type="radio" name="Логотип" value="Нужен логотип">Нужно нарисовать логотип</label><label class="o"><input type="radio" name="Логотип" value="Пока как в прототипе">Пока как в прототипе (оранжевый знак ТВР)</label><input class="inp" name="Фирменные цвета" placeholder="Фирменные цвета, если есть"></div>
+<div class="q"><h3>Домен и хостинг</h3><div class="d">Вы покупаете сами <span class="known">известно</span>. Можем подсказать с выбором.</div><input class="inp" name="Домен" placeholder="Какой домен купили или выбрали"><label class="o"><input type="checkbox" name="Хостинг" value="Нужна помощь с выбором хостинга">Нужна помощь с выбором хостинга/сервера</label></div>
+
+<div class="sec-t">Как зарабатывает сервис</div>
+<div class="q"><h3>Монетизация специалистов</h3><div class="d">Можно несколько. На старте часто делают бесплатно, чтобы набрать мастеров.</div>
+<label class="o"><input type="checkbox" name="Монетизация" value="Пока бесплатно для всех">Пока бесплатно для всех</label><label class="o"><input type="checkbox" name="Монетизация" value="Платное размещение анкеты (в месяц)">Платное размещение анкеты (в месяц)</label><label class="o"><input type="checkbox" name="Монетизация" value="Платное поднятие в выдаче / закрепление">Платное поднятие в выдаче / закрепление сверху</label><label class="o"><input type="checkbox" name="Монетизация" value="Платный значок «Проверенный» / премиум">Платный значок или премиум-аккаунт</label><label class="o"><input type="checkbox" name="Монетизация" value="Оплата за каждый показ телефона / заявку">Оплата за каждый показ телефона или заявку</label><label class="o"><input type="checkbox" name="Монетизация" value="Реклама (магазины стройматериалов)">Реклама магазинов стройматериалов</label><input class="inp" name="Монетизация — другое / цены" placeholder="Другое, примерные цены"></div>
+<div class="q"><h3>Приём оплат на сайте</h3><label class="o"><input type="radio" name="Оплата на сайте" value="Не нужна на старте">Не нужна на старте</label><label class="o"><input type="radio" name="Оплата на сайте" value="Нужна (ЮKassa/Т-Банк и т.п.)">Нужна (ЮKassa, Т-Банк и т.п.)</label><label class="o"><input type="radio" name="Оплата на сайте" value="Не знаю">Пока не знаю</label></div>
+
+<div class="sec-t">Специалисты и анкеты</div>
+<div class="q"><h3>Категории</h3><div class="d">Как в прототипе. Снимите лишнее, допишите недостающее.</div>
+<div id="cats"></div><input class="inp" name="Категории — добавить" placeholder="Добавить категории: например, Демонтаж, Сварка, Дизайн интерьера"></div>
+<div class="q"><h3>Обязательные поля анкеты</h3><div class="d">Без них карточку нельзя отправить на модерацию.</div>
+<label class="o"><input type="checkbox" name="Обязательно" value="Фото профиля" checked>Фото профиля</label><label class="o"><input type="checkbox" name="Обязательно" value="Минимум 3 фото работ">Минимум 3 фото работ</label><label class="o"><input type="checkbox" name="Обязательно" value="Хотя бы одна услуга с ценой" checked>Хотя бы одна услуга с ценой</label><label class="o"><input type="checkbox" name="Обязательно" value="Опыт работы">Опыт работы</label><label class="o"><input type="checkbox" name="Обязательно" value="Районы выезда" checked>Районы выезда</label><label class="o"><input type="checkbox" name="Обязательно" value="Описание от 100 символов">Описание от 100 символов</label><input class="inp" name="Обязательно — другое" placeholder="Другое"></div>
+<div class="q"><h3>Проверка специалистов</h3><div class="d">Модерация каждой карточки и изменения — через Telegram-бота <span class="known">известно</span>. Нужна ли дополнительная проверка?</div>
+<label class="o"><input type="radio" name="Проверка документов" value="Только модерация карточки">Только модерация карточки</label><label class="o"><input type="radio" name="Проверка документов" value="Паспорт (фото, не публикуется) → значок «Документы проверены»">Паспорт (фото, не публикуется) — значок «Документы проверены»</label><label class="o"><input type="radio" name="Проверка документов" value="Статус самозанятого/ИП">Статус самозанятого или ИП</label><label class="o"><input type="radio" name="Проверка документов" value="По желанию мастера, за значок">По желанию мастера — за значок</label></div>
+<div class="q"><h3>Кто модерирует</h3><input class="inp" name="Модераторы" placeholder="Кто будет модератором, сколько человек, их Telegram"><input class="inp" name="Срок модерации" placeholder="За какое время обещаем проверку (например, 1 рабочий день)"></div>
+
+<div class="sec-t">Заказчики, телефоны и отзывы</div>
+<div class="q"><h3>Показ телефона</h3><div class="d">Телефон скрыт, виден только после входа через Яндекс ID <span class="known">известно</span>.</div>
+<label class="o"><input type="checkbox" name="Телефон" value="Показывать мастеру, кто смотрел его телефон">Показывать мастеру, кто открыл его телефон</label><label class="o"><input type="checkbox" name="Телефон" value="Ограничить число показов в день на человека">Ограничить число показов в день на одного пользователя</label><label class="o"><input type="checkbox" name="Телефон" value="Мастер может скрыть телефон и принимать только заявки">Мастер может скрыть телефон и принимать только заявки</label></div>
+<div class="q"><h3>Заявки и связь</h3><label class="o"><input type="checkbox" name="Связь" value="Заявка мастеру с сайта" checked>Заявка мастеру с сайта (как в вашем макете)</label><label class="o"><input type="checkbox" name="Связь" value="Чат на сайте">Чат на сайте между заказчиком и мастером</label><label class="o"><input type="checkbox" name="Связь" value="Кнопки WhatsApp/Telegram">Кнопки WhatsApp/Telegram мастера</label><label class="o"><input type="checkbox" name="Связь" value="Уведомления мастеру в Telegram">Уведомления мастеру о заявках в Telegram</label><label class="o"><input type="checkbox" name="Связь" value="Уведомления на почту">Уведомления на почту</label></div>
+<div class="q"><h3>Правила отзывов</h3><label class="o"><input type="radio" name="Отзывы — кто" value="Любой вошедший через Яндекс ID">Любой, кто вошёл через Яндекс ID</label><label class="o"><input type="radio" name="Отзывы — кто" value="Только кто открыл телефон или отправил заявку">Только кто открыл телефон или отправил заявку этому мастеру</label><label class="o"><input type="radio" name="Отзывы — кто" value="Только после подтверждённой заявки">Только после заявки, которую мастер отметил выполненной</label>
+<label class="o"><input type="checkbox" name="Отзывы — правила" value="Отзывы проходят модерацию" checked>Отзывы проходят модерацию</label><label class="o"><input type="checkbox" name="Отзывы — правила" value="Мастер может ответить на отзыв">Мастер может ответить на отзыв</label><label class="o"><input type="checkbox" name="Отзывы — правила" value="Можно прикрепить фото">Можно прикрепить фото к отзыву</label><label class="o"><input type="checkbox" name="Отзывы — правила" value="Перенос отзывов с Авито/2ГИС по ссылке">Перенос отзывов мастера с Авито/2ГИС по ссылке</label></div>
+
+<div class="sec-t">Контент и развитие</div>
+<div class="q"><h3>Статьи и советы</h3><label class="o"><input type="radio" name="Статьи" value="Нужны, пишет редакция">Нужны, пишет редакция</label><label class="o"><input type="radio" name="Статьи" value="Нужны, пишут и мастера (через модерацию)">Нужны, пишут и мастера (через модерацию), как в вашем макете</label><label class="o"><input type="radio" name="Статьи" value="Позже">Позже</label></div>
+<div class="q"><h3>Следующие города</h3><div class="d">Старт — Барнаул <span class="known">известно</span>. Какие города дальше и когда?</div><input class="inp" name="Следующие города" placeholder="Например: Бийск, Новосибирск — весной"></div>
+<div class="q"><h3>Мобильное приложение</h3><div class="d">Сайт делаем как приложение на телефоне, его можно установить на экран. Нужно ли позже приложение в RuStore/App Store/Google Play?</div><label class="o"><input type="radio" name="Приложение" value="Хватит сайта">Хватит сайта</label><label class="o"><input type="radio" name="Приложение" value="Нужно позже">Нужно позже</label><label class="o"><input type="radio" name="Приложение" value="Не знаю">Не знаю</label></div>
+<div class="q"><h3>Документы для сайта</h3><label class="o"><input type="radio" name="Юрдокументы" value="Подготовите вы (оферта, политика ПДн)">Подготовьте вы (пользовательское соглашение, политика ПДн)</label><label class="o"><input type="radio" name="Юрдокументы" value="Есть свой юрист">Есть свой юрист</label></div>
+<div class="q"><h3>Замечания к прототипу</h3><textarea class="inp" name="Замечания к прототипу" placeholder="Что поменять, что добавить, что лишнее"></textarea></div>
+</form>
+</main>
+<div class="bar-b" style="max-width:720px;margin:0 auto"><button class="btn" id="cp">Скопировать</button><button class="btn pri" id="dl">Скачать ответы (.txt)</button></div>
+<div class="toast" id="t"></div>
+<script>
+(function(){const cats=['Ремонт квартир','Плиточные работы','Сантехника','Электрика','Установка дверей','Отделка стен','Полы','Потолки','Окна и балконы','Кровля','Фундамент и кладка'];
+document.getElementById('cats').innerHTML=cats.map(c=>`<label class="o"><input type="checkbox" name="Категории" value="${c}" checked>${c}</label>`).join('');
+const f=document.getElementById('f'),K='tvr_anketa_v1';
+try{const s=JSON.parse(localStorage.getItem(K)||'null');if(s){[...f.elements].forEach(el=>{if(!el.name)return;const v=s[el.name];if(v===undefined)return;if(el.type==='checkbox')el.checked=v.includes(el.value);else if(el.type==='radio')el.checked=v===el.value;else el.value=v})}}catch(e){}
+function data(){const o={};[...f.elements].forEach(el=>{if(!el.name)return;if(el.type==='checkbox'){o[el.name]=o[el.name]||[];if(el.checked)o[el.name].push(el.value)}else if(el.type==='radio'){if(el.checked)o[el.name]=el.value;else if(!(el.name in o))o[el.name]=''}else o[el.name]=el.value.trim()});return o}
+f.addEventListener('input',()=>localStorage.setItem(K,JSON.stringify(data())));f.addEventListener('change',()=>localStorage.setItem(K,JSON.stringify(data())));
+function txt(){const o=data();let t='Анкета по проекту ТВР\n'+new Date().toLocaleString('ru-RU')+'\n\n';Object.keys(o).forEach(k=>{const v=Array.isArray(o[k])?o[k].join('; '):o[k];t+=k+': '+(v||'—')+'\n'});return t}
+function toast(m){const e=document.getElementById('t');e.textContent=m;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2200)}
+document.getElementById('dl').onclick=()=>{const b=new Blob([txt()],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='anketa-tvr.txt';a.click();toast('Файл сохранён — пришлите его нам')};
+document.getElementById('cp').onclick=()=>{navigator.clipboard.writeText(txt()).then(()=>toast('Ответы скопированы'),()=>toast('Не удалось скопировать'))};})();
+</script></body></html>

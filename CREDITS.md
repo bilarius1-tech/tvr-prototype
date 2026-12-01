@@ -1,0 +1,119 @@
+# Фото в прототипе
+
+Демо-изображения, только для прототипа. Источники:
+
+- plitka-1.jpg: Unsplash, https://unsplash.com/photos/photo-1552321554-5fefe8c9ef14 (Unsplash License)
+- plitka-2.jpg: Unsplash, https://unsplash.com/photos/photo-1584622650111-993a426fbf0a (Unsplash License)
+- plitka-3.jpg: Unsplash, https://unsplash.com/photos/photo-1604709177225-055f99402ea3 (Unsplash License)
+- plitka-4.jpg: Unsplash, https://unsplash.com/photos/photo-1620626011761-996317b8d101 (Unsplash License)
+- plitka-5.jpg: juhansonin / https://www.flickr.com/photos/38869431@N00/370158236 — license CC by via Openverse
+- plitka-6.jpg: wwarby / https://www.flickr.com/photos/26782864@N00/6963447776 — license CC by via Openverse
+- plitka-7.jpg: jm3 / https://www.flickr.com/photos/37996588780@N01/329539195 — license CC by-sa via Openverse
+- plitka-8.jpg: Joe Shlabotnik / https://www.flickr.com/photos/40646519@N00/2938395412 — license CC by via Openverse
+- plitka-9.jpg: Red Moon Sanctuary / https://www.flickr.com/photos/71646105@N03/12244309085 — license CC by via Openverse
+- plitka-10.jpg: rileyroxx / https://www.flickr.com/photos/41216460@N00/127381664 — license CC by via Openverse
+- santehnika-1.jpg: Unsplash, https://unsplash.com/photos/photo-1585704032915-c3400ca199e7 (Unsplash License)
+- santehnika-2.jpg: Unsplash, https://unsplash.com/photos/photo-1607472586893-edb57bdc0e39 (Unsplash License)
+- santehnika-3.jpg: Unsplash, https://unsplash.com/photos/photo-1595514535415-dae8580c416c (Unsplash License)
+- santehnika-4.jpg: Unsplash, https://unsplash.com/photos/photo-1600566752355-35792bedcfea (Unsplash License)
+- santehnika-5.jpg: DDFic / https://www.flickr.com/photos/13684545@N00/456776450 — license CC by via Openverse
+- santehnika-6.jpg: rick / https://www.flickr.com/photos/35034361412@N01/294035034 — license CC by via Openverse
+- santehnika-7.jpg: mskogly / https://www.flickr.com/photos/75761601@N00/65486988 — license CC by via Openverse
+- elektrika-1.jpg: Unsplash, https://unsplash.com/photos/photo-1621905251189-08b45d6a269e (Unsplash License)
+- elektrika-2.jpg: Unsplash, https://unsplash.com/photos/photo-1621905252507-b35492cc74b4 (Unsplash License)
+- elektrika-3.jpg: Unsplash, https://unsplash.com/photos/photo-1558002038-1055907df827 (Unsplash License)
+- elektrika-4.jpg: scottbb / https://www.flickr.com/photos/34197011@N00/202290783 — license CC by-sa via Openverse
+- elektrika-5.jpg: www.trek.today / https://www.flickr.com/photos/34107995@N00/1496376457 — license CC by via Openverse
+- elektrika-6.jpg: Unsplash, https://unsplash.com/photos/photo-1565183928294-7063f23ce0f8 (Unsplash License)
+- remont-1.jpg: Unsplash, https://unsplash.com/photos/photo-1484154218962-a197022b5858 (Unsplash License)
+- remont-2.jpg: Unsplash, https://unsplash.com/photos/photo-1502672260266-1c1ef2d93688 (Unsplash License)
+- remont-3.jpg: Unsplash, https://unsplash.com/photos/photo-1522708323590-d24dbb6b0267 (Unsplash License)
+- remont-4.jpg: Unsplash, https://unsplash.com/photos/photo-1524758631624-e2822e304c36 (Unsplash License)
+- remont-5.jpg: Unsplash, https://unsplash.com/photos/photo-1533779283484-8ad4940aa3a8 (Unsplash License)
+- remont-6.jpg: Unsplash, https://unsplash.com/photos/photo-1560448204-e02f11c3d0e2 (Unsplash License)
+- remont-7.jpg: Unsplash, https://unsplash.com/photos/photo-1595846519845-68e298c2edd8 (Unsplash License)
+- remont-8.jpg: Unsplash, https://unsplash.com/photos/photo-1600210492486-724fe5c67fb0 (Unsplash License)
+- remont-9.jpg: Unsplash, https://unsplash.com/photos/photo-1600607687939-ce8a6c25118c (Unsplash License)
+- remont-10.jpg: Unsplash, https://unsplash.com/photos/photo-1615529182904-14819c35db37 (Unsplash License)
+- remont-11.jpg: Unsplash, https://unsplash.com/photos/photo-1615873968403-89e068629265 (Unsplash License)
+- remont-12.jpg: Unsplash, https://unsplash.com/photos/photo-1616046229478-9901c5536a45 (Unsplash License)
+- remont-13.jpg: Unsplash, https://unsplash.com/photos/photo-1618221195710-dd6b41faaea6 (Unsplash License)
+- remont-14.jpg: Unsplash, https://unsplash.com/photos/photo-1631679706909-1844bbd07221 (Unsplash License)
+- otdelka-1.jpg: Unsplash, https://unsplash.com/photos/photo-1562259949-e8e7689d7828 (Unsplash License)
+- otdelka-2.jpg: Unsplash, https://unsplash.com/photos/photo-1574359411659-15573a27fd0c (Unsplash License)
+- otdelka-3.jpg: Unsplash, https://unsplash.com/photos/photo-1517581177682-a085bb7ffb15 (Unsplash License)
+- otdelka-4.jpg: Unsplash, https://unsplash.com/photos/photo-1586023492125-27b2c045efd7 (Unsplash License)
+- otdelka-5.jpg: Unsplash, https://unsplash.com/photos/photo-1513694203232-719a280e022f (Unsplash License)
+- otdelka-6.jpg: Unsplash, https://unsplash.com/photos/photo-1519710164239-da123dc03ef4 (Unsplash License)
+- otdelka-7.jpg: Unsplash, https://unsplash.com/photos/photo-1505691938895-1758d7feb511 (Unsplash License)
+- otdelka-8.jpg: Laqfoil Ltd. / https://commons.wikimedia.org/w/index.php?curid=38729915 — license CC by-sa via Openverse
+- dveri-1.jpg: The Finishing Company Richmond Va / https://www.flickr.com/photos/23141008@N06/5419835281 — license CC by via Openverse
+- dveri-2.jpg: Unsplash, https://unsplash.com/photos/photo-1493809842364-78817add7ffb (Unsplash License)
+- dveri-3.jpg: Unsplash, https://unsplash.com/photos/photo-1556911220-bff31c812dba (Unsplash License)
+- dveri-4.jpg: Unsplash, https://unsplash.com/photos/photo-1609766857041-ed402ea8069a (Unsplash License)
+- dveri-5.jpg: Unsplash, https://unsplash.com/photos/photo-1617104678098-de229db51175 (Unsplash License)
+- dveri-6.jpg: Unsplash, https://unsplash.com/photos/photo-1574873215043-44119461cb3b (Unsplash License)
+- okna-1.jpg: Unsplash, https://unsplash.com/photos/photo-1581578731548-c64695cc6952 (Unsplash License)
+- okna-2.jpg: Unsplash, https://unsplash.com/photos/photo-1600573472550-8090b5e0745e (Unsplash License)
+- okna-3.jpg: Unsplash, https://unsplash.com/photos/photo-1590725140246-20acdee442be (Unsplash License)
+- okna-4.jpg: Unsplash, https://unsplash.com/photos/photo-1493809842364-78817add7ffb (Unsplash License)
+- poly-1.jpg: AFresh1 / https://www.flickr.com/photos/39976636@N03/4609394589 — license CC by via Openverse
+- poly-2.jpg: Unsplash, https://unsplash.com/photos/photo-1589939705384-5185137a7f0f (Unsplash License)
+- poly-3.jpg: Unsplash, https://unsplash.com/photos/photo-1530124566582-a618bc2615dc (Unsplash License)
+- poly-4.jpg: Unsplash, https://unsplash.com/photos/photo-1504148455328-c376907d081c (Unsplash License)
+- poly-5.jpg: Unsplash, https://unsplash.com/photos/photo-1503387762-592deb58ef4e (Unsplash License)
+- potolki-1.jpg: Laqfoil Ltd. / https://commons.wikimedia.org/w/index.php?curid=38729915 — license CC by-sa via Openverse
+- potolki-2.jpg: Laqfoil Ltd. / https://commons.wikimedia.org/w/index.php?curid=38729917 — license CC by-sa via Openverse
+- potolki-3.jpg: Georg Pik / https://commons.wikimedia.org/w/index.php?curid=85138227 — license CC cc0 via Openverse
+- potolki-4.jpg: Unsplash, https://unsplash.com/photos/photo-1574873215043-44119461cb3b (Unsplash License)
+- potolki-5.jpg: Unsplash, https://unsplash.com/photos/photo-1590725140246-20acdee442be (Unsplash License)
+- krovlya-1.jpg: Unsplash, https://unsplash.com/photos/photo-1632759145351-1d592919f522 (Unsplash License)
+- krovlya-2.jpg: Unsplash, https://unsplash.com/photos/photo-1503594384566-461fe158e797 (Unsplash License)
+- krovlya-3.jpg: Filter Forge / https://www.flickr.com/photos/93421824@N06/8946733631 — license CC by via Openverse
+- krovlya-4.jpg: Public Domain Photos / https://www.flickr.com/photos/28958738@N06/7940419130 — license CC by via Openverse
+- krovlya-5.jpg: pointnshoot / https://www.flickr.com/photos/18244673@N00/362936240 — license CC by via Openverse
+- krovlya-6.jpg: pointnshoot / https://www.flickr.com/photos/18244673@N00/362760217 — license CC by via Openverse
+- krovlya-7.jpg: michael clarke stuff / https://www.flickr.com/photos/19646736@N00/2478351308 — license CC by-sa via Openverse
+- krovlya-8.jpg: Unsplash, https://unsplash.com/photos/photo-1572120360610-d971b9d7767c (Unsplash License)
+- krovlya-9.jpg: Unsplash, https://unsplash.com/photos/photo-1605276374104-dee2a0ed3cd6 (Unsplash License)
+- fundament-1.jpg: Unsplash, https://unsplash.com/photos/photo-1541888946425-d81bb19240f5 (Unsplash License)
+- fundament-2.jpg: ArmchairBuilder.com / https://www.flickr.com/photos/66526224@N02/7345466238 — license CC by via Openverse
+- fundament-3.jpg: ArmchairBuilder.com / https://www.flickr.com/photos/66526224@N02/7345476880 — license CC by via Openverse
+- fundament-4.jpg: SteelMaster Buildings / https://www.flickr.com/photos/35055618@N07/5020572131 — license CC by-sa via Openverse
+- fundament-5.jpg: Rubber Dragon / https://www.flickr.com/photos/65219016@N04/6270207121 — license CC by-sa via Openverse
+- fundament-6.jpg: Falling Outside The Normal Moral Constraints / https://www.flickr.com/photos/66926737@N08/29947248771 — license CC by via Openverse
+- fundament-7.jpg: BuddaBoy / https://www.flickr.com/photos/54968095@N00/14994450419 — license CC by-nd via Openverse
+- fundament-8.jpg: Unsplash, https://unsplash.com/photos/photo-1600566753190-17f0baa2a6c3 (Unsplash License)
+- fundament-9.jpg: Unsplash, https://unsplash.com/photos/photo-1600585154340-be6161a56a0c (Unsplash License)
+- a01.jpg: Unsplash photo-1438761681033-6461ffad8d80 (Unsplash License)
+- a02.jpg: Unsplash photo-1463453091185-61582044d556 (Unsplash License)
+- a03.jpg: Unsplash photo-1472099645785-5658abf4ff4e (Unsplash License)
+- a04.jpg: Unsplash photo-1492562080023-ab3db95bfbce (Unsplash License)
+- a05.jpg: Unsplash photo-1494790108377-be9c29b29330 (Unsplash License)
+- a06.jpg: Unsplash photo-1499996860823-5214fcc65f8f (Unsplash License)
+- a07.jpg: Unsplash photo-1500048993953-d23a436266cf (Unsplash License)
+- a08.jpg: Unsplash photo-1500648767791-00dcc994a43e (Unsplash License)
+- a09.jpg: Unsplash photo-1504593811423-6dd665756598 (Unsplash License)
+- a10.jpg: Unsplash photo-1506794778202-cad84cf45f1d (Unsplash License)
+- a11.jpg: Unsplash photo-1507003211169-0a1dd7228f2d (Unsplash License)
+- a12.jpg: Unsplash photo-1508214751196-bcfd4ca60f91 (Unsplash License)
+- a13.jpg: Unsplash photo-1517841905240-472988babdf9 (Unsplash License)
+- a14.jpg: Unsplash photo-1519085360753-af0119f7cbe7 (Unsplash License)
+- a15.jpg: Unsplash photo-1522529599102-193c0d76b5b6 (Unsplash License)
+- a16.jpg: Unsplash photo-1527980965255-d3b416303d12 (Unsplash License)
+- a17.jpg: Unsplash photo-1531427186611-ecfd6d936c79 (Unsplash License)
+- a18.jpg: Unsplash photo-1534030347209-467a5b0ad3e6 (Unsplash License)
+- a19.jpg: Unsplash photo-1535713875002-d1d0cf377fde (Unsplash License)
+- a20.jpg: Unsplash photo-1539571696357-5a69c17a67c6 (Unsplash License)
+- a21.jpg: Unsplash photo-1542909168-82c3e7fdca5c (Unsplash License)
+- a22.jpg: Unsplash photo-1544005313-94ddf0286df2 (Unsplash License)
+- a23.jpg: Unsplash photo-1547425260-76bcadfb4f2c (Unsplash License)
+- a24.jpg: Unsplash photo-1552058544-f2b08422138a (Unsplash License)
+- a25.jpg: Unsplash photo-1557862921-37829c790f19 (Unsplash License)
+- a26.jpg: Unsplash photo-1560250097-0b93528c311a (Unsplash License)
+- a27.jpg: Unsplash photo-1564564321837-a57b7070ac4f (Unsplash License)
+- a28.jpg: Unsplash photo-1568602471122-7832951cc4c5 (Unsplash License)
+- a29.jpg: Unsplash photo-1570295999919-56ceb5ecca61 (Unsplash License)
+- a30.jpg: Unsplash photo-1599566150163-29194dcaad36 (Unsplash License)
+- a31.jpg: Unsplash photo-1607990281513-2c110a25bd8c (Unsplash License)
+- a32.jpg: Unsplash photo-1633332755192-727a05c4013d (Unsplash License)
